@@ -1,0 +1,12 @@
+{
+    "name": "task-master-root",
+    "version": "1.0.0",
+    "description": "Root directory for Task Master Application",
+    "scripts": {
+        "postinstall": "npm install --prefix backend && npm install --prefix frontend",
+        "start": "concurrently \"npm start --prefix backend\" \"npm run dev --prefix frontend\""
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
